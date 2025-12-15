@@ -1,0 +1,588 @@
+/* http://meyerweb.com/eric/tools/css/reset/
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+  display: block;
+}
+body {
+  line-height: 1;
+}
+ol,
+ul {
+  list-style: none;
+}
+blockquote,
+q {
+  quotes: none;
+}
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+  content: "";
+  content: none;
+}
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+/** end reset css**/
+body {
+  font-family: "Work Sans";
+  font-size: 14px;
+  background: #FFFEF8;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  margin: 50px 150px;
+}
+header li:hover {
+  cursor:pointer
+}
+header nav ul {
+  gap: 20px;
+}
+header img {
+  height: 22px;
+}
+header a {
+  text-decoration: none;
+}
+section {
+  margin: 50px 200px;
+}
+footer {
+  height: 60px;
+  background: white;
+  align-content: center;
+}
+h1 {
+  display: flex;
+  flex-direction: column;
+  font-family: "Syne";
+  font-size: 22px;
+  font-weight: 800;
+  color: #b1663c;
+}
+
+h1 > span {
+  font-family: "Work Sans";
+  font-size: 10px;
+  letter-spacing: 0.1em;
+}
+
+h2 {
+  font-family: "Syne";
+  font-weight: 700;
+  font-size: 30px;
+  color: #1d6154;
+}
+
+figcaption {
+  font-size: 13px;
+  color: #3D3D3D;
+}
+nav ul {
+  display: flex;
+  align-items: center;
+  list-style-type: none;
+  justify-content: flex-end;
+  font-size: 14px;
+  font-weight: 300;
+}
+nav li {
+  padding: 0 10px;
+  font-size: 1.2em;
+  font-weight: 400;
+}
+
+li:hover {
+  color: #b1663c;
+}
+footer nav ul li {
+  font-size: 14px;
+  font-weight: 300;
+  margin: 0 100px;
+}
+#introduction {
+  display: flex;
+  align-items: center;
+  margin: 150px 200px;
+}
+#introduction figure {
+  flex: 1;
+}
+#introduction img {
+  display: block;
+  width: 80%;
+}
+
+#introduction article {
+  flex: 1;
+}
+#introduction h2 {
+  margin-bottom: 1em;
+}
+
+#introduction p {
+  margin-bottom: 0.5em;
+}
+
+#portfolio h2 {
+  text-align: center;
+}
+
+.filter {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  height: 38px;
+  margin: 2.5em 0;
+  justify-content: center;
+}
+
+.filter-choice {
+  height: 37px;
+  min-width: 100px;
+  font-family: "Syne";
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  color: #1d6154;
+  background-color: white;
+  border-radius: 60px;
+  border: 1px solid #1d6154;
+  align-content: center;
+  text-align: center;
+}
+
+.filter-choice:nth-child(3) {
+  min-width: 157px;
+}
+.filter-choice:nth-child(4) {
+  min-width: 198px;
+}
+
+.filter-choice:hover,
+.filter-choice.active {
+  background-color: #1d6154;
+  color: white;
+}
+
+.gallery {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-column-gap: 20px;
+  grid-row-gap: 20px;
+}
+
+.gallery img {
+  width: 100%;
+}
+#contact, #section-login {
+  width: 50%;
+  margin: auto;
+}
+#contact > * {
+  text-align: center;
+}
+#contact h2, #section-login h2 {
+  margin-bottom: 20px;
+}
+#contact form, #section-login form {
+  text-align: left;
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  color: #3D3D3D;
+}
+
+#contact input, #section-login input {
+  height: 50px;
+  font-size: 1.2em;
+  border: none;
+  box-shadow: 0px 4px 14px rgba(0, 0, 0, 0.09);
+}
+#contact label, #section-login label {
+  margin: 2em 0 1em 0;
+}
+#contact textarea {
+  border: none;
+  box-shadow: 0px 4px 14px rgba(0, 0, 0, 0.09);
+}
+
+input[type="submit"] {
+  font-family: "Syne";
+  font-weight: 700;
+  color: white;
+  background-color: #1d6154;
+  margin: 2em auto;
+  width: 180px;
+  text-align: center;
+  border-radius: 60px;
+}
+
+
+
+/* LOGIN STYLE */
+.login {
+	text-decoration: none;
+	color: black;
+}
+
+.login:hover {
+	color: #B1663C;
+}
+
+#section-login h2 {
+	text-align: center;
+	margin-top: 242px;
+}
+
+#section-login p {
+	text-align: center;
+    margin-bottom: 230px;
+}
+.connect-btn {
+  cursor: pointer;
+}
+.login-error {
+  text-align: center;
+  color: red;
+  font-weight: bold;
+  display:none;
+  margin-bottom: 30px;
+}
+
+
+/* Edit bar */
+.edit-bar {
+  display:none;
+  height: 59px;
+  justify-content: center;
+  align-items: center;
+  background-color: black;
+}
+
+.edit-btn {
+  display: flex;
+  background-color: black;
+  color: white;
+  border: none;
+  font-family: 'Work Sans';
+	font-size: 16px;
+  gap: 10px;
+}
+
+
+/* Bouton Modifier */
+.title-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 0;
+  height:30px;
+  margin-bottom: 3em;
+}
+
+.title-container h2 {
+  margin: 0;
+}
+
+.btn-modifier {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  background: transparent;
+  font-family: "Work Sans";
+  font-size: 14px;
+  color: #000;
+  cursor: pointer;
+}
+
+.btn-modifier i {
+  color: #000;
+}
+
+
+
+
+/* ===== MODALE ===== */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  display: none;      
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+.modal-overlay.open { display: flex; }
+
+.modal {
+  position: relative;
+  width: 430px;
+  height: 588px;
+  overflow: hidden;
+  background: #fff;
+  border-radius: 10px;
+  padding: 50px 100px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.modal-close {
+  position: absolute;
+  top: 14px; right: 14px;
+  font-size: 30px;
+  line-height: 1;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.modal-title {
+  font-family: "Work Sans";
+  font-size: 26px;
+  text-align: center;
+  margin: 10px 0 26px;
+  color: #000;
+}
+
+.modal-grid {
+  display: grid;
+  padding: 20px 0;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 30px 10px;
+}
+
+.modal-item {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background: #f4f4f4;
+}
+
+.modal-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.modal-trash {
+  position: absolute;
+  top: 6px; right: 6px;
+  width: 24px; height: 24px;
+  border: none;
+  border-radius: 3px;
+  background: #000;
+  color: #fff;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.modal-trash i { font-size: 12px; }
+
+.modal-divider {
+  height: 1px;
+  background: #B3B3B3;
+  margin: 40px 0;
+}
+
+.modal-add-btn {
+  display: block;
+  margin: 0 auto; 
+  width: 237px;
+  height: 36px;
+  border: none;
+  border-radius: 60px;
+  background: #1d6154;
+  color: #fff;
+  font-family: "Syne";
+  font-weight: 700;
+  cursor: pointer;
+}
+
+
+
+
+
+/* MODALE AJOUT PHOTO */
+.upload-zone {
+  position: relative;
+  background: #E8F1F6;
+  border-radius: 3px;
+  height: 170px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 30px;
+  cursor: pointer;
+}
+
+.upload-preview {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 3px;
+}
+
+.upload-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #B9C5CC;
+  font-size: 14px;
+}
+
+.upload-placeholder i {
+  font-size: 60px;
+  color: #B9C5CC;
+  margin-bottom: 10px;
+}
+
+.upload-btn {
+  background: #CBD6DC;
+  color: #306685;
+  padding: 8px 20px;
+  border-radius: 50px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.modal-back {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  font-size: 18px;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.modal-form label {
+  display: block;
+  font-weight: 600;
+  margin-top: 15px;
+  margin-bottom: 8px;
+}
+
+.modal-form input,
+.modal-form select {
+  width: 100%;
+  height: 40px;
+  border: none;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+  font-size: 14px;
+  padding: 8px 10px;
+}
